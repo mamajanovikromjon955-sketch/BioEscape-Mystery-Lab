@@ -1,0 +1,1256 @@
+{
+  "meta": {
+    "gameTitle": {
+      "uz": "BIO-QOCHISH: Laboratoriya sirlari",
+      "en": "BIO-ESCAPE: Secrets of the Laboratory"
+    },
+    "ui": {
+      "home": {
+        "uz": "Zonalar",
+        "en": "Zones"
+      },
+      "hint": {
+        "uz": "Maslahat",
+        "en": "Hint"
+      },
+      "inv": {
+        "uz": "INVENTAR",
+        "en": "INVENTORY"
+      },
+      "dyk": {
+        "uz": "Bilasizmi?",
+        "en": "Did You Know?"
+      },
+      "next": {
+        "uz": "Keyingi zonaga o'tish ➔",
+        "en": "Proceed to Next Zone ➔"
+      },
+      "rotateTitle": {
+        "uz": "Ekraningizni yotiq (Landscape) holatga burang",
+        "en": "Rotate your device to Landscape"
+      },
+      "rotateDesc": {
+        "uz": "Laboratoriyani to'liq ko'rish uchun telefonni gorizontal ushlang.",
+        "en": "Hold your phone horizontally for the full laboratory view."
+      }
+    }
+  },
+  "zones": [
+    {
+      "id": 1,
+      "themeClass": "theme-zone-1",
+      "title": {
+        "uz": "1-zona: Mikrobiologiya",
+        "en": "Zone 1: Microbiology"
+      },
+      "stageLabel": {
+        "uz": "1-zona • 1–10-bosqichlar",
+        "en": "Zone 1 • Stages 1–10"
+      },
+      "doorCode": "472",
+      "keypadMode": "digits",
+      "didYouKnow": {
+        "uz": "Optik mikroskop yordamida bakteriyalarni 1000 martagacha kattalashtirib ko'rish mumkin, indikator eritmalar esa muhit kislotaliligi (pH) o'zgarishini darhol rang orqali ko'rsatadi.",
+        "en": "An optical microscope magnifies bacteria up to 1000x, while indicator solutions immediately reveal pH changes through color shifts."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devordagi laboratoriya stoliga o'ting: adras muqovali daftarni o'qing, pipetka va ko'k reagentni oling.",
+            "en": "Go to the workbench on Wall 2: read the adras-covered notebook, pick up the pipette and the blue reagent."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "Inventarda pipetkani tanlab, reagent ustiga bosing — tayyor indikator hosil bo'ladi. Uni Petri idishiga tomizing (1-raqam: 4).",
+            "en": "Select the pipette in your inventory and click the reagent to craft an indicator. Drop it onto the Petri dish (1st digit: 4)."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "To'liq kod: 472 (Petri idishi = 4, daftar = 7, mikroskopdagi bakteriyalar = 2). 1-devordagi eshik qulfiga 472 kiriting.",
+            "en": "Full code: 472 (Petri dish = 4, notebook = 7, bacteria under microscope = 2). Enter 472 on Wall 1's door keypad."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab1/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Chiqish eshigi",
+            "en": "Wall 1: Exit Door"
+          },
+          "hotspots": [
+            {
+              "id": "door_keypad",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "keypad",
+              "label": {
+                "uz": "Eshik kod qulfi",
+                "en": "Door Keypad"
+              }
+            },
+            {
+              "id": "main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab1/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Asosiy laboratoriya stoli",
+            "en": "Wall 2: Main Workbench"
+          },
+          "hotspots": [
+            {
+              "id": "notebook_adras",
+              "x": 22,
+              "y": 71,
+              "w": 16,
+              "h": 10,
+              "type": "notebook",
+              "label": {
+                "uz": "Adras muqovali daftar",
+                "en": "Adras Notebook"
+              }
+            },
+            {
+              "id": "reagent_bottle",
+              "x": 41,
+              "y": 60,
+              "w": 5,
+              "h": 11,
+              "type": "pickup",
+              "itemId": "reagent",
+              "label": {
+                "uz": "Feruza reagent",
+                "en": "Turquoise Reagent"
+              }
+            },
+            {
+              "id": "glass_pipette",
+              "x": 43,
+              "y": 71,
+              "w": 11,
+              "h": 6,
+              "type": "pickup",
+              "itemId": "pipette",
+              "label": {
+                "uz": "Shisha pipetka",
+                "en": "Glass Pipette"
+              }
+            },
+            {
+              "id": "petri_dish",
+              "x": 39,
+              "y": 76,
+              "w": 9,
+              "h": 7,
+              "type": "petri",
+              "label": {
+                "uz": "Petri idishi",
+                "en": "Petri Dish"
+              }
+            },
+            {
+              "id": "microscope",
+              "x": 50,
+              "y": 42,
+              "w": 12,
+              "h": 31,
+              "type": "microscope",
+              "label": {
+                "uz": "Optik mikroskop",
+                "en": "Optical Microscope"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab1/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Namunalar shkafi",
+            "en": "Wall 3: Specimen Cabinet"
+          },
+          "hotspots": [
+            {
+              "id": "pomegranate_poster",
+              "x": 88,
+              "y": 24,
+              "w": 10,
+              "h": 28,
+              "type": "inspect",
+              "text": {
+                "uz": "Anor va o'simlik hujayrasi plakati. Professor Genomning yozuvi: 'Har bir kashfiyot kuzatishdan boshlanadi'.",
+                "en": "Pomegranate & plant cell chart. Professor Genome's note: 'Every discovery begins with observation.'"
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab1/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Panjarali deraza va seyf",
+            "en": "Wall 4: Panjara Window & Safe"
+          },
+          "hotspots": [
+            {
+              "id": "wall_safe",
+              "x": 76,
+              "y": 26,
+              "w": 18,
+              "h": 28,
+              "type": "inspect",
+              "text": {
+                "uz": "Po'lat devor seyfi. Ichida 2-zona ('DNK tuzilishi') uchun genetik kod parchasi saqlanmoqda.",
+                "en": "Brushed-steel wall safe. Contains the genetic code fragment for Zone 2."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "themeClass": "theme-zone-2",
+      "title": {
+        "uz": "2-zona: DNK tuzilishi",
+        "en": "Zone 2: DNA Structure"
+      },
+      "stageLabel": {
+        "uz": "2-zona • 11–20-bosqichlar",
+        "en": "Zone 2 • Stages 11–20"
+      },
+      "doorCode": "3020",
+      "keypadMode": "digits",
+      "didYouKnow": {
+        "uz": "Chargaff qoidasiga ko'ra, ikki zanjirli DNK molekulasida Adenin (A) miqdori Timin (T) ga, Guanin (G) miqdori esa Sitozin (C) ga teng bo'ladi (A=T, G≡C).",
+        "en": "According to Chargaff's rule, in double-stranded DNA, Adenine (A) equals Thymine (T), and Guanine (G) equals Cytosine (C)."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devordagi DNK qo'sh spiral modelini oching va 9 ta nukleotid juftligini komplementarlik qoidasi (A–T, G–C) bo'yicha to'ldiring.",
+            "en": "Inspect the 3D DNA double helix on Wall 2 and complete the 9 base pairs using complementarity (A–T, G–C)."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "A=T orasida 2 ta, G≡C orasida 3 ta vodorod bog'i bor. 9 juftlikda jami 22 ta bog' chiqadi — shu 22 raqami bilan 3-devordagi seyfni oching.",
+            "en": "A=T has 2 hydrogen bonds and G≡C has 3. The 9 pairs total 22 bonds — enter 22 on Wall 3's safe."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "Seyfdan 'A = 30%' yozuvi chiqadi. Chargaff qoidasi: T = 30%, qolgan 40% G va C ga teng bo'linadi (G = 20%). Eshik kodi: 3020.",
+            "en": "The safe reveals 'A = 30%'. Chargaff's rule: T = 30%, and the remaining 40% splits equally between G and C (G = 20%). Door code: 3020."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab2/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Genom xonasi eshigi",
+            "en": "Wall 1: Genome Room Exit"
+          },
+          "hotspots": [
+            {
+              "id": "z2_door_keypad",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "keypad",
+              "label": {
+                "uz": "4 xonali kod qulfi",
+                "en": "4-Digit Keypad"
+              }
+            },
+            {
+              "id": "z2_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab2/wall_2.webp",
+          "name": {
+            "uz": "2-devor: DNK spiral modeli",
+            "en": "Wall 2: DNA Helix Workbench"
+          },
+          "hotspots": [
+            {
+              "id": "dna_helix_model",
+              "x": 42,
+              "y": 28,
+              "w": 16,
+              "h": 42,
+              "type": "dna_helix",
+              "label": {
+                "uz": "3D DNK qo'sh spiral modeli",
+                "en": "3D DNA Double Helix"
+              }
+            },
+            {
+              "id": "dna_notebook",
+              "x": 20,
+              "y": 70,
+              "w": 15,
+              "h": 10,
+              "type": "dna_notes",
+              "label": {
+                "uz": "Vodorod bog'lari daftari",
+                "en": "Hydrogen Bonds Notebook"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab2/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Nukleotidlar va seyf",
+            "en": "Wall 3: Nucleotides & Safe"
+          },
+          "hotspots": [
+            {
+              "id": "nucleotide_cabinet",
+              "x": 18,
+              "y": 24,
+              "w": 22,
+              "h": 48,
+              "type": "inspect",
+              "text": {
+                "uz": "4 xil nukleotid eritmalari (A, T, G, C). Chargaff eslatmasi: A=T (2 bog'), G≡C (3 bog').",
+                "en": "4 nucleotide solutions (A, T, G, C). Chargaff note: A=T (2 bonds), G≡C (3 bonds)."
+              }
+            },
+            {
+              "id": "chargaff_safe",
+              "x": 75,
+              "y": 27,
+              "w": 17,
+              "h": 26,
+              "type": "safe_22",
+              "label": {
+                "uz": "Chargaff seyfi (2 xonali)",
+                "en": "Chargaff Safe (2-Digit)"
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab2/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Replikatsiya stendi",
+            "en": "Wall 4: Replication Bench"
+          },
+          "hotspots": [
+            {
+              "id": "replication_machine",
+              "x": 63,
+              "y": 46,
+              "w": 16,
+              "h": 24,
+              "type": "replication",
+              "label": {
+                "uz": "DNK replikatsiya qurilmasi",
+                "en": "DNA Replication Apparatus"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "themeClass": "theme-zone-3",
+      "title": {
+        "uz": "3-zona: Oqsil biosintezi",
+        "en": "Zone 3: Protein Biosynthesis"
+      },
+      "stageLabel": {
+        "uz": "3-zona • 21–30-bosqichlar",
+        "en": "Zone 3 • Stages 21–30"
+      },
+      "doorCode": "GENE",
+      "keypadMode": "letters",
+      "didYouKnow": {
+        "uz": "Ribosomalarda oqsil sintezi ikki bosqichda kechadi: avval yadroda DNK matritsasi asosida iRNK sintezlanadi (transkripsiya), so'ng ribosomada tRNKlar aminokislotalarni keltirib zanjir tuzadi (translyatsiya).",
+        "en": "Protein synthesis occurs in two steps: first mRNA is transcribed from a DNA template in the nucleus, then tRNAs bring amino acids to the ribosome to assemble the polypeptide chain (translation)."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devordagi Ribosoma konveyerini oching: DNK matritsa zanjiri (3'–CCA CTT TTA CTT–5') asosida iRNK kodonlarini tuzing (RNKda T o'rniga U bo'ladi).",
+            "en": "Inspect the Ribosome Conveyor on Wall 2: transcribe the DNA template (3'–CCA CTT TTA CTT–5') into mRNA codons (U replaces T in RNA)."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "Hosil bo'lgan iRNK kodonlari: GGU — GAA — AAU — GAA. Kodon jadvalidan ularning bir harfli aminokislota belgilarini toping.",
+            "en": "The resulting mRNA codons are: GGU — GAA — AAU — GAA. Match them to their single-letter amino acid symbols using the codon chart."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "GGU = Gly (G), GAA = Glu (E), AAU = Asn (N), GAA = Glu (E). Eshikning 4 harfli qulfiga GENE so'zini kiriting.",
+            "en": "GGU = Gly (G), GAA = Glu (E), AAU = Asn (N), GAA = Glu (E). Enter GENE on Wall 1's 4-letter keypad."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab3/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Ribosoma sexi eshigi",
+            "en": "Wall 1: Ribosome Workshop Exit"
+          },
+          "hotspots": [
+            {
+              "id": "z3_door_keypad",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "keypad",
+              "label": {
+                "uz": "4 harfli kod qulfi",
+                "en": "4-Letter Keypad"
+              }
+            },
+            {
+              "id": "z3_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab3/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Ribosoma konveyeri",
+            "en": "Wall 2: Ribosome Conveyor"
+          },
+          "hotspots": [
+            {
+              "id": "ribosome_bench",
+              "x": 38,
+              "y": 48,
+              "w": 24,
+              "h": 24,
+              "type": "ribosome_game",
+              "label": {
+                "uz": "Transkripsiya va translyatsiya stendi",
+                "en": "Transcription & Translation Bench"
+              }
+            },
+            {
+              "id": "codon_wall_chart",
+              "x": 42,
+              "y": 20,
+              "w": 16,
+              "h": 24,
+              "type": "codon_chart",
+              "label": {
+                "uz": "Genetik kodon jadvali",
+                "en": "Genetic Codon Chart"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab3/wall_3.webp",
+          "name": {
+            "uz": "3-devor: tRNK modellari javoni",
+            "en": "Wall 3: tRNA Models Cabinet"
+          },
+          "hotspots": [
+            {
+              "id": "trna_cabinet",
+              "x": 20,
+              "y": 24,
+              "w": 22,
+              "h": 48,
+              "type": "inspect",
+              "text": {
+                "uz": "Beda bargi shaklidagi tRNK modellari. Har bir tRNK o'z antikodoni orqali iRNK kodoniga mos aminokislotani ribosomaga tashiydi.",
+                "en": "Cloverleaf tRNA models. Each tRNA carries a specific amino acid to the ribosome via its complementary anticodon."
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab3/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Polipeptid sintezatori",
+            "en": "Wall 4: Polypeptide Synthesizer"
+          },
+          "hotspots": [
+            {
+              "id": "polypeptide_unit",
+              "x": 58,
+              "y": 42,
+              "w": 18,
+              "h": 26,
+              "type": "inspect",
+              "text": {
+                "uz": "Polipeptid zanjiri yig'uvchi modul. 4 ta aminokislota to'g'ri ulansa, 'GENE' genetik kodi faollashadi.",
+                "en": "Polypeptide chain assembly unit. Linking the 4 amino acids in sequence reveals the 'GENE' code."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "themeClass": "theme-zone-4",
+      "title": {
+        "uz": "4-zona: Fotosintez (Oranjereya)",
+        "en": "Zone 4: Photosynthesis (Greenhouse)"
+      },
+      "stageLabel": {
+        "uz": "4-zona • 31–40-bosqichlar",
+        "en": "Zone 4 • Stages 31–40"
+      },
+      "doorCode": "6616",
+      "keypadMode": "digits",
+      "didYouKnow": {
+        "uz": "Fotosintez jarayonida yashil o'simliklar quyosh nuri energiyasi yordamida 6 molekula CO₂ va 6 molekula H₂O dan 1 molekula glyukoza (C₆H₁₂O₆) va 6 molekula kislorod (O₂) sintezlaydi.",
+        "en": "During photosynthesis, green plants use solar energy to synthesize 1 molecule of glucose (C₆H₁₂O₆) and 6 molecules of oxygen (O₂) from 6 CO₂ and 6 H₂O."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "4-devordagi kimyoviy tenglama doskasini oching va fotosintez reaksiyasi koeffitsiyentlarini (CO₂, H₂O, C₆H₁₂O₆, O₂) tenglashtiring.",
+            "en": "Inspect the chemical equation board on Wall 4 and balance the coefficients for photosynthesis (CO₂, H₂O, C₆H₁₂O₆, O₂)."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "Tenglama: 6CO₂ + 6H₂O → 1C₆H₁₂O₆ + 6O₂. Koeffitsiyentlar ketma-ketligi: 6, 6, 1, 6. Shuningdek 2-devordagi yorug'lik va CO₂ dastagini 20 pufakchaga sozlang.",
+            "en": "Balanced equation: 6CO₂ + 6H₂O → 1C₆H₁₂O₆ + 6O₂. Coefficient sequence: 6, 6, 1, 6. Also tune light & CO₂ on Wall 2 to produce 20 bubbles/min."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "1-devordagi chiqish eshigi qulfiga 6616 kodini kiriting.",
+            "en": "Enter code 6616 on Wall 1's exit door keypad."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab4/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Oranjereya chiqish eshigi",
+            "en": "Wall 1: Greenhouse Exit Door"
+          },
+          "hotspots": [
+            {
+              "id": "z4_door_keypad",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "keypad",
+              "label": {
+                "uz": "4 xonali kod qulfi",
+                "en": "4-Digit Keypad"
+              }
+            },
+            {
+              "id": "z4_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab4/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Yorug'lik va CO₂ stendi",
+            "en": "Wall 2: Light & CO₂ Workbench"
+          },
+          "hotspots": [
+            {
+              "id": "photo_chamber",
+              "x": 38,
+              "y": 36,
+              "w": 24,
+              "h": 34,
+              "type": "photo_game",
+              "label": {
+                "uz": "Yorug'lik va CO₂ boshqaruvi (20 pufakcha)",
+                "en": "Light & CO₂ Regulator (20 Bubbles)"
+              }
+            },
+            {
+              "id": "photo_notebook",
+              "x": 64,
+              "y": 64,
+              "w": 14,
+              "h": 10,
+              "type": "photo_notes",
+              "label": {
+                "uz": "Oranjereya kuzatuv daftari",
+                "en": "Greenhouse Field Notebook"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab4/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Xromatografiya va pigmentlar",
+            "en": "Wall 3: Chromatography & Pigments"
+          },
+          "hotspots": [
+            {
+              "id": "chroma_cabinet",
+              "x": 20,
+              "y": 24,
+              "w": 22,
+              "h": 48,
+              "type": "chroma_game",
+              "label": {
+                "uz": "Barg pigmentlari xromatografiyasi",
+                "en": "Leaf Pigment Chromatography"
+              }
+            },
+            {
+              "id": "z4_pomegranate_bowl",
+              "x": 74,
+              "y": 54,
+              "w": 18,
+              "h": 16,
+              "type": "inspect",
+              "text": {
+                "uz": "Anor ko'chati va Rishton sopol kosasi. Yashil barglarda xlorofill a va b yorug'lik energiyasini kimyoviy energiyaga aylantiradi.",
+                "en": "Pomegranate sapling and Rishton ceramic bowl. Chlorophyll a & b in green leaves convert light energy into chemical energy."
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab4/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Fotosintez tenglamasi stoli",
+            "en": "Wall 4: Photosynthesis Equation Bench"
+          },
+          "hotspots": [
+            {
+              "id": "equation_board",
+              "x": 56,
+              "y": 44,
+              "w": 20,
+              "h": 24,
+              "type": "equation_game",
+              "label": {
+                "uz": "Fotosintez tenglamasini tenglashtirish",
+                "en": "Balance Photosynthesis Equation"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "themeClass": "theme-zone-5",
+      "title": {
+        "uz": "5-zona: Oziq zanjiri (Akvarium zali)",
+        "en": "Zone 5: Food Chain (Aquarium Hall)"
+      },
+      "stageLabel": {
+        "uz": "5-zona • 41–50-bosqichlar",
+        "en": "Zone 5 • Stages 41–50"
+      },
+      "doorCode": "KEY",
+      "keypadMode": "key",
+      "didYouKnow": {
+        "uz": "Ekologik piramidaning 10% qoidasiga ko'ra, bir trofik darajadan keyingisiga energiyaning atigi 10 foizi o'tadi (10 000 kJ → 1 000 kJ → 100 kJ → 10 kJ), qolgan 90% nafas olish va issiqlik sifatida sarflanadi.",
+        "en": "Under the 10% ecological pyramid rule, only 10% of energy transfers from one trophic level to the next (10,000 kJ → 1,000 kJ → 100 kJ → 10 kJ), while 90% is lost as heat and respiration."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devordagi katta akvariumni va 4-devordagi energiya piramidasi doskasini ko'ring: oziq zanjirida 3-pog'ona (mayda baliq — gambuziya) yetishmayapti.",
+            "en": "Examine the large aquarium on Wall 2 and the energy pyramid chalkboard on Wall 4: the 3rd trophic level (small fish — gambusia) is missing."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "10% qoidasi bo'yicha: 1-pog'ona (elodeya) = 10 000 kJ, 2-pog'ona (dafniya) = 1 000 kJ, 3-pog'ona = 100 kJ. 3-devordagi qulf qutiga 0100 kodini kiriting.",
+            "en": "By the 10% rule: Level 1 (elodea) = 10,000 kJ, Level 2 (daphnia) = 1,000 kJ, Level 3 = 100 kJ. Enter 0100 on Wall 3's locked metal box."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "Qutidan chiqqan Gambuziya baliq kartasini akvariumdagi bo'sh o'ringa joylashtiring — suv tiniqlashadi va tubidan eshik kaliti chiqadi. Kalitni inventardan tanlab 1-devordagi eshikni oching.",
+            "en": "Place the Gambusia fish card from the box into the empty slot in the aquarium — the water clears and reveals the exit key. Select the key to unlock Wall 1's door."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab5/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Akvarium zali eshigi",
+            "en": "Wall 1: Aquarium Hall Exit"
+          },
+          "hotspots": [
+            {
+              "id": "z5_door_lock",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "key_door",
+              "label": {
+                "uz": "Kalitli eshik qulfi",
+                "en": "Keyhole Door Lock"
+              }
+            },
+            {
+              "id": "z5_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "key_door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab5/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Markaziy akvarium",
+            "en": "Wall 2: Central Aquarium"
+          },
+          "hotspots": [
+            {
+              "id": "aquarium_tank",
+              "x": 35,
+              "y": 36,
+              "w": 30,
+              "h": 34,
+              "type": "aquarium_game",
+              "label": {
+                "uz": "Ekotizim akvariumi (4 trofik daraja)",
+                "en": "Ecosystem Aquarium (4 Trophic Levels)"
+              }
+            },
+            {
+              "id": "aqua_notebook",
+              "x": 66,
+              "y": 64,
+              "w": 14,
+              "h": 10,
+              "type": "aqua_notes",
+              "label": {
+                "uz": "Ekologiya kuzatuv daftari",
+                "en": "Ecology Field Notebook"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab5/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Qulflangan metall quti",
+            "en": "Wall 3: Locked Metal Box"
+          },
+          "hotspots": [
+            {
+              "id": "metal_box_0100",
+              "x": 74,
+              "y": 26,
+              "w": 18,
+              "h": 26,
+              "type": "box_0100",
+              "label": {
+                "uz": "4 xonali metall quti",
+                "en": "4-Digit Locked Metal Box"
+              }
+            },
+            {
+              "id": "coral_cabinet",
+              "x": 18,
+              "y": 24,
+              "w": 22,
+              "h": 48,
+              "type": "inspect",
+              "text": {
+                "uz": "Suv organizmlari kolleksiyasi: Elodeya (produsent), Dafniya (1-tartib konsument), Gambuziya (2-tartib konsument), Cho'rtan baliq (3-tartib konsument).",
+                "en": "Aquatic organisms collection: Elodea (producer), Daphnia (primary consumer), Gambusia (secondary consumer), Pike (tertiary consumer)."
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab5/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Energiya piramidasi doskasi",
+            "en": "Wall 4: Energy Pyramid Chalkboard"
+          },
+          "hotspots": [
+            {
+              "id": "pyramid_board",
+              "x": 54,
+              "y": 38,
+              "w": 22,
+              "h": 26,
+              "type": "pyramid_zoom",
+              "label": {
+                "uz": "10% energiya piramidasi chizmasi",
+                "en": "10% Energy Pyramid Diagram"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "themeClass": "theme-zone-6",
+      "title": {
+        "uz": "6-zona: Hujayra bo'linishi (Mitoz)",
+        "en": "Zone 6: Cell Division (Mitosis)"
+      },
+      "stageLabel": {
+        "uz": "6-zona • 51–60-bosqichlar",
+        "en": "Zone 6 • Stages 51–60"
+      },
+      "doorCode": "6148",
+      "keypadMode": "digits",
+      "didYouKnow": {
+        "uz": "Mitoz bo'linish 4 asosiy bosqichdan iborat: Profaza (xromosomalar spirallashadi), Metafaza (ekvatorda saf tortadi), Anafaza (xromatidalarning qutblarga tortilishi) va Telofaza (ikki yangi yadro shakllanadi).",
+        "en": "Mitosis consists of 4 main phases: Prophase (chromosomes condense), Metaphase (chromosomes align at the equator), Anaphase (chromatids separate to poles), and Telophase (two new nuclei form)."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devordagi kuchli mikroskopda 4 ta preparat shishasini birin-ketin fokuslang va har birining mitoz bosqichini hamda shisha raqamini yozib oling.",
+            "en": "Focus all 4 specimen slides under the research microscope on Wall 2 and note each slide's mitosis phase and glass slide number."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "Preparatlar: №4 = Anafaza, №1 = Metafaza, №8 = Telofaza, №6 = Profaza. Ularni mitoz ketma-ketligida joylashtiring: Profaza → Metafaza → Anafaza → Telofaza.",
+            "en": "Slides: #4 = Anaphase, #1 = Metaphase, #8 = Telophase, #6 = Prophase. Arrange them in mitotic order: Prophase → Metaphase → Anaphase → Telophase."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "Profaza (6) → Metafaza (1) → Anafaza (4) → Telofaza (8). 1-devordagi chiqish eshigi qulfiga 6148 kodini kiriting.",
+            "en": "Prophase (6) → Metaphase (1) → Anaphase (4) → Telophase (8). Enter code 6148 on Wall 1's exit door keypad."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab6/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Sitologiya xonasi eshigi",
+            "en": "Wall 1: Cytology Room Exit"
+          },
+          "hotspots": [
+            {
+              "id": "z6_door_keypad",
+              "x": 58,
+              "y": 40,
+              "w": 7,
+              "h": 11,
+              "type": "keypad",
+              "label": {
+                "uz": "4 xonali kod qulfi",
+                "en": "4-Digit Keypad"
+              }
+            },
+            {
+              "id": "z6_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab6/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Sitologiya mikroskopi va preparatlar",
+            "en": "Wall 2: Cytology Microscope & Slides"
+          },
+          "hotspots": [
+            {
+              "id": "mitosis_scope",
+              "x": 42,
+              "y": 38,
+              "w": 18,
+              "h": 32,
+              "type": "mitosis_microscope",
+              "label": {
+                "uz": "4 preparatli tadqiqot mikroskopi",
+                "en": "4-Slide Research Microscope"
+              }
+            },
+            {
+              "id": "mitosis_chart",
+              "x": 42,
+              "y": 16,
+              "w": 16,
+              "h": 20,
+              "type": "mitosis_sequencer",
+              "label": {
+                "uz": "Hujayra sikli va bosqichlar plakati",
+                "en": "Cell Cycle & Phases Poster"
+              }
+            },
+            {
+              "id": "cyto_notebook",
+              "x": 62,
+              "y": 64,
+              "w": 14,
+              "h": 10,
+              "type": "cyto_notes",
+              "label": {
+                "uz": "Sitologiya kuzatuv daftari",
+                "en": "Cytology Field Notebook"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab6/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Bo'linish modellari shkafi",
+            "en": "Wall 3: Division Models Cabinet"
+          },
+          "hotspots": [
+            {
+              "id": "cyto_cabinet",
+              "x": 18,
+              "y": 24,
+              "w": 22,
+              "h": 48,
+              "type": "inspect",
+              "text": {
+                "uz": "Bo'linayotgan hujayra modellari: Profaza → Metafaza → Anafaza → Telofaza. Har bir preparat shishasida maxsus raqam belgilangan.",
+                "en": "Dividing cell models: Prophase → Metaphase → Anaphase → Telophase. Each glass slide bears an identification digit."
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab6/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Bo'linish urchug'i stendi",
+            "en": "Wall 4: Mitotic Spindle Bench"
+          },
+          "hotspots": [
+            {
+              "id": "spindle_model",
+              "x": 56,
+              "y": 42,
+              "w": 18,
+              "h": 26,
+              "type": "inspect",
+              "text": {
+                "uz": "Bo'linish urchug'i modeli: Metafazada xromosomalar hujayra ekvatorida joylashadi, anafazada esa qutblarga tortiladi.",
+                "en": "Mitotic spindle model: during metaphase chromosomes align at the cell equator, and during anaphase they move toward opposite poles."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "themeClass": "theme-zone-7",
+      "title": {
+        "uz": "7-zona: Odam skeleti (Anatomiya zali)",
+        "en": "Zone 7: Human Skeleton (Anatomy Hall)"
+      },
+      "stageLabel": {
+        "uz": "7-zona • 61–70-bosqichlar",
+        "en": "Zone 7 • Stages 61–70"
+      },
+      "doorCode": "7125",
+      "keypadMode": "digits",
+      "didYouKnow": {
+        "uz": "Odam umurtqa pog'onasi 33–34 ta umurtqadan tashkil topgan bo'lib, uning harakatchan bo'limlari: bo'yin (7 ta), ko'krak (12 ta) va bel (5 ta) umurtqalaridan iborat.",
+        "en": "The human vertebral column consists of 33–34 vertebrae, with its movable regions divided into 7 cervical, 12 thoracic, and 5 lumbar vertebrae."
+      },
+      "hints": [
+        {
+          "tier": 1,
+          "cost": 0,
+          "text": {
+            "uz": "2-devor va 3-devordagi shkaflardan odam skeletining 6 ta qismini (kalla, umurtqa, ko'krak qafasi, qo'llar, tos, oyoqlar) yig'ing.",
+            "en": "Collect the 6 human skeleton parts (skull, spine, ribcage, arms, pelvis, legs) from the cabinets on Walls 2 and 3."
+          }
+        },
+        {
+          "tier": 2,
+          "cost": 1,
+          "text": {
+            "uz": "2-devordagi siluetli doskaga barcha 6 ta suyak qismini joylashtiring (avval o'q skelet, so'ng qo'l-oyoq skeleti) va 4-devordagi umurtqa pog'onasi modelini ko'ring.",
+            "en": "Place all 6 bone parts onto Wall 2's silhouette board (axial skeleton first, then appendicular) and inspect the spine model on Wall 4."
+          }
+        },
+        {
+          "tier": 3,
+          "cost": 3,
+          "text": {
+            "uz": "Umurtqalar soni: bo'yin = 7, ko'krak = 12, bel = 5. 1-devordagi chiqish eshigi qulfiga 7125 kodini kiriting.",
+            "en": "Vertebrae count: cervical = 7, thoracic = 12, lumbar = 5. Enter code 7125 on Wall 1's exit door keypad."
+          }
+        }
+      ],
+      "walls": [
+        {
+          "id": 0,
+          "image": "assets/rooms/lab7/wall_1.webp",
+          "name": {
+            "uz": "1-devor: Anatomiya zali eshigi",
+            "en": "Wall 1: Anatomy Hall Exit"
+          },
+          "hotspots": [
+            {
+              "id": "z7_door_keypad",
+              "x": 60,
+              "y": 44,
+              "w": 7,
+              "h": 12,
+              "type": "keypad",
+              "label": {
+                "uz": "4 xonali kod qulfi",
+                "en": "4-Digit Keypad"
+              }
+            },
+            {
+              "id": "z7_main_door",
+              "x": 42,
+              "y": 21,
+              "w": 16,
+              "h": 54,
+              "type": "door",
+              "label": {
+                "uz": "Chiqish eshigi",
+                "en": "Exit Door"
+              }
+            }
+          ]
+        },
+        {
+          "id": 1,
+          "image": "assets/rooms/lab7/wall_2.webp",
+          "name": {
+            "uz": "2-devor: Odam silueti va skelet stoli",
+            "en": "Wall 2: Silhouette Board & Skeleton Bench"
+          },
+          "hotspots": [
+            {
+              "id": "silhouette_board",
+              "x": 40,
+              "y": 22,
+              "w": 20,
+              "h": 42,
+              "type": "skeleton_board",
+              "label": {
+                "uz": "Odam siluetli skelet doskasi",
+                "en": "Human Silhouette Skeleton Board"
+              }
+            },
+            {
+              "id": "axial_bones_desk",
+              "x": 34,
+              "y": 64,
+              "w": 30,
+              "h": 14,
+              "type": "collect_axial",
+              "label": {
+                "uz": "Kalla va ko'krak qafasi modellari",
+                "en": "Skull & Ribcage Models"
+              }
+            }
+          ]
+        },
+        {
+          "id": 2,
+          "image": "assets/rooms/lab7/wall_3.webp",
+          "name": {
+            "uz": "3-devor: Suyaklar vitrinasi",
+            "en": "Wall 3: Osteology Specimen Cabinet"
+          },
+          "hotspots": [
+            {
+              "id": "limb_bones_cabinet",
+              "x": 8,
+              "y": 24,
+              "w": 24,
+              "h": 48,
+              "type": "collect_limbs",
+              "label": {
+                "uz": "Qo'l, tos va oyoq suyaklari vitrinasi",
+                "en": "Arms, Pelvis & Legs Display Case"
+              }
+            },
+            {
+              "id": "z7_bronze_safe",
+              "x": 58,
+              "y": 42,
+              "w": 14,
+              "h": 16,
+              "type": "inspect",
+              "text": {
+                "uz": "Bronza devor seyfi: ichida 8-zona ('Genetika') uchun irsiy belgi kaliti saqlanmoqda.",
+                "en": "Brushed-bronze wall safe: houses the heredity key for Zone 8 (Genetics)."
+              }
+            }
+          ]
+        },
+        {
+          "id": 3,
+          "image": "assets/rooms/lab7/wall_4.webp",
+          "name": {
+            "uz": "4-devor: Umurtqa pog'onasi stendi",
+            "en": "Wall 4: Vertebral Column Bench"
+          },
+          "hotspots": [
+            {
+              "id": "spine_stand",
+              "x": 45,
+              "y": 30,
+              "w": 12,
+              "h": 34,
+              "type": "spine_zoom",
+              "label": {
+                "uz": "Odam umurtqa pog'onasi modeli",
+                "en": "Human Vertebral Column Model"
+              }
+            },
+            {
+              "id": "z7_walnut_chest",
+              "x": 58,
+              "y": 50,
+              "w": 12,
+              "h": 14,
+              "type": "inspect",
+              "text": {
+                "uz": "O'ymakor yong'oq sandiqcha: Professor Genom eslatmasi — 'Odamda ham, jirafada ham bo'yin umurtqalari 7 ta; qovurg'alar esa 12 juft ko'krak umurtqasiga birikadi.'",
+                "en": "Carved walnut chest: Professor Genome's note — 'Both humans and giraffes have 7 cervical vertebrae; 12 pairs of ribs attach to 12 thoracic vertebrae.'"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
