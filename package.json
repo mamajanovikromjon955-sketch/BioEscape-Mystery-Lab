@@ -1,0 +1,18 @@
+{
+  "name": "bioescape-mystery-lab",
+  "version": "1.0.0",
+  "description": "BioEscape: Mystery Lab \u2014 Educational 3D Biology Escape Room Game",
+  "main": "index.html",
+  "scripts": {
+    "prepare-web": "rm -rf www && mkdir -p www && cp -r index.html css js data assets www/",
+    "android:init": "npm run prepare-web && npx cap add android && npx cap sync android",
+    "android:sync": "npm run prepare-web && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^6.1.2",
+    "@capacitor/core": "^6.1.2"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^6.1.2"
+  }
+}

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>BioEscape: Mystery Lab</title>
+  <link rel="icon" type="image/png" href="assets/icon/icon-512.png" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Portrait Orientation Guard -->
+  <div id="rotate-overlay" class="rotate-overlay">
+    <div class="rotate-card">
+      <div class="rotate-icon">📱↻</div>
+      <h2 id="rotate-title">Ekraningizni yotiq (Landscape) holatga burang</h2>
+      <p id="rotate-desc">Laboratoriyani to'liq ko'rish uchun telefonni gorizontal ushlang.</p>
+    </div>
+  </div>
+
+  <!-- Main Game Container -->
+  <div id="game-app" class="game-app">
+    <!-- Top Bar: Warm Walnut Wood & Samarkand Turquoise Trim -->
+    <header class="top-bar">
+      <div class="wall-indicator">
+        <span class="tile-badge">❖</span>
+        <span id="wall-name">1-devor: Chiqish eshigi</span>
+      </div>
+      <div class="level-progress" id="level-progress-text">1-zona • 1–10-bosqichlar</div>
+      <div class="top-actions">
+        <button id="btn-sound" class="icon-btn" title="Ovoz">🔊</button>
+        <button id="btn-reset" class="icon-btn" title="Qayta boshlash">↻</button>
+      </div>
+    </header>
+
+    <!-- Left 5-Slot Inventory Column -->
+    <aside class="inventory-panel" aria-label="Inventar">
+      <button id="inv-up" class="inv-arrow" title="Yuqoriga">▲</button>
+      <div id="inventory-slots" class="inventory-slots"></div>
+      <button id="inv-down" class="inv-arrow" title="Pastga">▼</button>
+      <div class="inv-hint-label" id="inv-label">INVENTAR</div>
+    </aside>
+
+    <!-- Main 4-Wall Viewport -->
+    <main id="room-viewport" class="room-viewport">
+      <div id="room-canvas-layer" class="room-canvas-layer">
+        <img id="wall-image" class="wall-image" src="assets/rooms/lab1/wall_1.webp" alt="Laboratoriya devori" />
+        <canvas id="fallback-canvas" class="fallback-canvas"></canvas>
+        <div id="hotspots-layer" class="hotspots-layer"></div>
+      </div>
+
+      <!-- Left / Right Wall Navigation Buttons -->
+      <button id="nav-left" class="wall-nav-btn nav-left" aria-label="Chap devor">❮</button>
+      <button id="nav-right" class="wall-nav-btn nav-right" aria-label="O'ng devor">❯</button>
+
+      <!-- Floating Toast Message -->
+      <div id="toast-box" class="toast-box hidden"></div>
+    </main>
+
+    <!-- Bottom HUD Bar -->
+    <footer class="bottom-hud">
+      <button id="btn-home" class="hud-btn">
+        <span>🏛️</span> <span id="lbl-home">Bosh menyu</span>
+      </button>
+
+      <div class="hud-pill timer-pill">
+        <span>⏱️</span> <span id="hud-timer">00:00</span>
+      </div>
+
+      <div class="hud-pill zone-pill">
+        <span id="hud-zone-title">1-zona: Mikrobiologiya</span>
+      </div>
+
+      <button id="btn-lang" class="hud-btn lang-btn">
+        🌐 <span id="hud-lang-label">UZ</span>
+      </button>
+
+      <div class="hud-pill coin-pill">
+        <span>🧬</span> <span id="hud-coins">10</span>
+      </div>
+
+      <button id="btn-hint" class="hud-btn hint-btn">
+        <span>💡</span> <span id="lbl-hint">Maslahat</span>
+      </button>
+    </footer>
+  </div>
+
+  <!-- Zoom / Mini-Game Modal -->
+  <div id="zoom-modal" class="modal-backdrop hidden">
+    <div class="modal-card zoom-card">
+      <div class="modal-header">
+        <h3 id="zoom-title">Obyekt</h3>
+        <button id="zoom-close" class="close-btn">✕</button>
+      </div>
+      <div id="zoom-body" class="zoom-body"></div>
+      <div id="zoom-footer" class="zoom-footer"></div>
+    </div>
+  </div>
+
+  <!-- Keypad Lock Modal -->
+  <div id="keypad-modal" class="modal-backdrop hidden">
+    <div class="modal-card keypad-card">
+      <div class="modal-header">
+        <h3 id="keypad-title">Elektron kodli qulf</h3>
+        <button id="keypad-close" class="close-btn">✕</button>
+      </div>
+      <div class="keypad-display" id="keypad-display">_ _ _</div>
+      <div class="keypad-grid" id="keypad-grid"></div>
+    </div>
+  </div>
+
+  <!-- Hint Modal -->
+  <div id="hint-modal" class="modal-backdrop hidden">
+    <div class="modal-card hint-card">
+      <div class="modal-header">
+        <h3 id="hint-modal-title">Professor Genom eslatmasi</h3>
+        <button id="hint-close" class="close-btn">✕</button>
+      </div>
+      <div id="hint-body" class="hint-body"></div>
+    </div>
+  </div>
+
+  <!-- Level Complete / Did You Know Modal -->
+  <div id="win-modal" class="modal-backdrop hidden">
+    <div class="modal-card win-card">
+      <div class="win-badge">✨ 1-ZONA YAKUNLANDI ✨</div>
+      <h2 id="win-title">Laboratoriya eshigi ochildi!</h2>
+      <div id="win-stars" class="win-stars">⭐⭐⭐</div>
+      <div class="did-you-know-box">
+        <strong id="dyk-header">Bilasizmi?</strong>
+        <p id="dyk-text"></p>
+      </div>
+      <button id="btn-next-level" class="primary-action-btn">Keyingi bosqichga o'tish ➔</button>
+    </div>
+  </div>
+
+  <script src="js/audio.js"></script>
+  <script src="js/engine.js"></script>
+</body>
+</html>

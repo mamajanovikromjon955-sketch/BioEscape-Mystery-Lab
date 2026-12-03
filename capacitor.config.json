@@ -1,0 +1,9 @@
+{
+  "appId": "uz.biocalculator.bioescape",
+  "appName": "BioEscape: Mystery Lab",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
